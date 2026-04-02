@@ -3,6 +3,6 @@ SELECT COUNT(*) AS total_customers
 FROM customers;
 
 -- Sample Query: Sales by region
-SELECT region, SUM(sales_amount) AS total_sales
+SELECT Type, SUM(sales_amount) AS total_sales
 FROM sales
-GROUP BY region;
+GROUP BY Type;
